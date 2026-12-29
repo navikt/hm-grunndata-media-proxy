@@ -3,7 +3,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 val jvmTarget = "25"
-val micronautVersion = "5.2.2"
+val micronautVersion = "5.2.11"
 val logbackEncoderVersion = "9.0"
 val imageIOJpgPluginVersion = "3.14.0"
 
@@ -12,7 +12,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.allopen") version "2.3.21"
     id("java")
     id("com.gradleup.shadow") version "9.6.1"
-    id("io.micronaut.application") version "5.0.2"
+    id("io.micronaut.application") version "5.1.0"
     id("com.google.devtools.ksp") version "2.3.10"
 }
 
